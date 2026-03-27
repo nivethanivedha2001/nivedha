@@ -1,4 +1,5 @@
-a = "rammar"
+a = input("enter a word")
+
 if a[::-1] == a:
     print(a)
 else:
