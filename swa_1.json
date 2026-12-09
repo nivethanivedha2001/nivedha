@@ -1,0 +1,338 @@
+[
+  {
+    "name": "A.csv",
+    "path": "A.csv",
+    "sha": "7def96a714dc8ff006932d359e45c5476507dd11",
+    "size": 293517,
+    "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/A.csv?ref=main",
+    "html_url": "https://github.com/squareshift/stock_analysis/blob/main/A.csv",
+    "git_url": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/7def96a714dc8ff006932d359e45c5476507dd11",
+    "download_url": "https://raw.githubusercontent.com/squareshift/stock_analysis/main/A.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/squareshift/stock_analysis/contents/A.csv?ref=main",
+      "git": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/7def96a714dc8ff006932d359e45c5476507dd11",
+      "html": "https://github.com/squareshift/stock_analysis/blob/main/A.csv"
+    }
+  },
+  {
+    "name": "AA.csv",
+    "path": "AA.csv",
+    "sha": "8febf2d5cb2d46ad1c209f185fdabc0122f7a0e5",
+    "size": 70663,
+    "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/AA.csv?ref=main",
+    "html_url": "https://github.com/squareshift/stock_analysis/blob/main/AA.csv",
+    "git_url": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/8febf2d5cb2d46ad1c209f185fdabc0122f7a0e5",
+    "download_url": "https://raw.githubusercontent.com/squareshift/stock_analysis/main/AA.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/squareshift/stock_analysis/contents/AA.csv?ref=main",
+      "git": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/8febf2d5cb2d46ad1c209f185fdabc0122f7a0e5",
+      "html": "https://github.com/squareshift/stock_analysis/blob/main/AA.csv"
+    }
+  },
+  {
+    "name": "AAC.csv",
+    "path": "AAC.csv",
+    "sha": "dd53a2811062b02a1da231c5ffb141b2dafbf8c8",
+    "size": 11483,
+    "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/AAC.csv?ref=main",
+    "html_url": "https://github.com/squareshift/stock_analysis/blob/main/AAC.csv",
+    "git_url": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/dd53a2811062b02a1da231c5ffb141b2dafbf8c8",
+    "download_url": "https://raw.githubusercontent.com/squareshift/stock_analysis/main/AAC.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/squareshift/stock_analysis/contents/AAC.csv?ref=main",
+      "git": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/dd53a2811062b02a1da231c5ffb141b2dafbf8c8",
+      "html": "https://github.com/squareshift/stock_analysis/blob/main/AAC.csv"
+    }
+  },
+  {
+    "name": "AAL.csv",
+    "path": "AAL.csv",
+    "sha": "1d15c4b01b7eae90bcbcfb50c2ade07bf91427be",
+    "size": 214109,
+    "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/AAL.csv?ref=main",
+    "html_url": "https://github.com/squareshift/stock_analysis/blob/main/AAL.csv",
+    "git_url": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/1d15c4b01b7eae90bcbcfb50c2ade07bf91427be",
+    "download_url": "https://raw.githubusercontent.com/squareshift/stock_analysis/main/AAL.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/squareshift/stock_analysis/contents/AAL.csv?ref=main",
+      "git": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/1d15c4b01b7eae90bcbcfb50c2ade07bf91427be",
+      "html": "https://github.com/squareshift/stock_analysis/blob/main/AAL.csv"
+    }
+  },
+  {
+    "name": "AAPL.csv",
+    "path": "AAPL.csv",
+    "sha": "36057596e42dc922dd3d2743b1e5a13735bdb26a",
+    "size": 311568,
+    "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/AAPL.csv?ref=main",
+    "html_url": "https://github.com/squareshift/stock_analysis/blob/main/AAPL.csv",
+    "git_url": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/36057596e42dc922dd3d2743b1e5a13735bdb26a",
+    "download_url": "https://raw.githubusercontent.com/squareshift/stock_analysis/main/AAPL.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/squareshift/stock_analysis/contents/AAPL.csv?ref=main",
+      "git": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/36057596e42dc922dd3d2743b1e5a13735bdb26a",
+      "html": "https://github.com/squareshift/stock_analysis/blob/main/AAPL.csv"
+    }
+  },
+  {
+    "name": "ACNB.csv",
+    "path": "ACNB.csv",
+    "sha": "83e42955e4383eeeaba347523ad11a2b17bf3ea8",
+    "size": "273210",
+    "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/ACNB.csv?ref=main",
+    "html_url": "https://github.com/squareshift/stock_analysis/blob/main/ACNB.csv",
+    "git_url": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/83e42955e4383eeeaba347523ad11a2b17bf3ea8",
+    "download_url": "https://raw.githubusercontent.com/squareshift/stock_analysis/main/ACNB.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/squareshift/stock_analysis/contents/ACNB.csv?ref=main",
+      "git": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/83e42955e4383eeeaba347523ad11a2b17bf3ea8",
+      "html": "https://github.com/squareshift/stock_analysis/blob/main/ACNB.csv"
+    }
+  },
+  {
+    "name": "ADUS.csv",
+    "path": "ADUS.csv",
+    "sha": "f05d3bba0869ca158e0e58472149073b19d7c036",
+    "size": 153630,
+    "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/ADUS.csv?ref=main",
+    "html_url": "https://github.com/squareshift/stock_analysis/blob/main/ADUS.csv",
+    "git_url": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/f05d3bba0869ca158e0e58472149073b19d7c036",
+    "download_url": "https://raw.githubusercontent.com/squareshift/stock_analysis/main/ADUS.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/squareshift/stock_analysis/contents/ADUS.csv?ref=main",
+      "git": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/f05d3bba0869ca158e0e58472149073b19d7c036",
+      "html": "https://github.com/squareshift/stock_analysis/blob/main/ADUS.csv"
+    }
+  },
+  {
+    "name": "AGI.csv",
+    "path": "AGI.csv",
+    "sha": "a0d491b1b3c14b4af21278ee6f9dc32056d900dc",
+    "size": 159084,
+    "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/AGI.csv?ref=main",
+    "html_url": "https://github.com/squareshift/stock_analysis/blob/main/AGI.csv",
+    "git_url": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/a0d491b1b3c14b4af21278ee6f9dc32056d900dc",
+    "download_url": "https://raw.githubusercontent.com/squareshift/stock_analysis/main/AGI.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/squareshift/stock_analysis/contents/AGI.csv?ref=main",
+      "git": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/a0d491b1b3c14b4af21278ee6f9dc32056d900dc",
+      "html": "https://github.com/squareshift/stock_analysis/blob/main/AGI.csv"
+    }
+  },
+  {
+    "name": "ASM.csv",
+    "path": "ASM.csv",
+    "sha": "97a85f9db7b07e6ddff62cd3faeec0b6cf8cdc26",
+    "size": 189637,
+    "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/ASM.csv?ref=main",
+    "html_url": "https://github.com/squareshift/stock_analysis/blob/main/ASM.csv",
+    "git_url": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/97a85f9db7b07e6ddff62cd3faeec0b6cf8cdc26",
+    "download_url": "https://raw.githubusercontent.com/squareshift/stock_analysis/main/ASM.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/squareshift/stock_analysis/contents/ASM.csv?ref=main",
+      "git": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/97a85f9db7b07e6ddff62cd3faeec0b6cf8cdc26",
+      "html": "https://github.com/squareshift/stock_analysis/blob/main/ASM.csv"
+    }
+  },
+  {
+    "name": "BCML.csv",
+    "path": "BCML.csv",
+    "sha": "2f1bf55cff76da7c3951ca7f8068adf347d7783c",
+    "size": 114723,
+    "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/BCML.csv?ref=main",
+    "html_url": "https://github.com/squareshift/stock_analysis/blob/main/BCML.csv",
+    "git_url": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/2f1bf55cff76da7c3951ca7f8068adf347d7783c",
+    "download_url": "https://raw.githubusercontent.com/squareshift/stock_analysis/main/BCML.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/squareshift/stock_analysis/contents/BCML.csv?ref=main",
+      "git": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/2f1bf55cff76da7c3951ca7f8068adf347d7783c",
+      "html": "https://github.com/squareshift/stock_analysis/blob/main/BCML.csv"
+    }
+  },
+  {
+    "name": "BHP.csv",
+    "path": "BHP.csv",
+    "sha": "e0c7a23f821b3b3b39c9e7b4470eb1652757f289",
+    "size": 290605,
+    "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/BHP.csv?ref=main",
+    "html_url": "https://github.com/squareshift/stock_analysis/blob/main/BHP.csv",
+    "git_url": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/e0c7a23f821b3b3b39c9e7b4470eb1652757f289",
+    "download_url": "https://raw.githubusercontent.com/squareshift/stock_analysis/main/BHP.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/squareshift/stock_analysis/contents/BHP.csv?ref=main",
+      "git": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/e0c7a23f821b3b3b39c9e7b4470eb1652757f289",
+      "html": "https://github.com/squareshift/stock_analysis/blob/main/BHP.csv"
+    }
+  },
+  {
+    "name": "BWC.csv",
+    "path": "BWC.csv",
+    "sha": "cf6db968ee560ca82f01355c7f9023a207bd1746",
+    "size": 4813,
+    "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/BWC.csv?ref=main",
+    "html_url": "https://github.com/squareshift/stock_analysis/blob/main/BWC.csv",
+    "git_url": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/cf6db968ee560ca82f01355c7f9023a207bd1746",
+    "download_url": "https://raw.githubusercontent.com/squareshift/stock_analysis/main/BWC.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/squareshift/stock_analysis/contents/BWC.csv?ref=main",
+      "git": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/cf6db968ee560ca82f01355c7f9023a207bd1746",
+      "html": "https://github.com/squareshift/stock_analysis/blob/main/BWC.csv"
+    }
+  },
+  {
+    "name": "CAH.csv",
+    "path": "CAH.csv",
+    "sha": "dec08bfb6cf3b877c61b41c948c3989406dfd2b8",
+    "size": 292541,
+    "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/CAH.csv?ref=main",
+    "html_url": "https://github.com/squareshift/stock_analysis/blob/main/CAH.csv",
+    "git_url": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/dec08bfb6cf3b877c61b41c948c3989406dfd2b8",
+    "download_url": "https://raw.githubusercontent.com/squareshift/stock_analysis/main/CAH.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/squareshift/stock_analysis/contents/CAH.csv?ref=main",
+      "git": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/dec08bfb6cf3b877c61b41c948c3989406dfd2b8",
+      "html": "https://github.com/squareshift/stock_analysis/blob/main/CAH.csv"
+    }
+  },
+  {
+    "name": "CDE.csv",
+    "path": "CDE.csv",
+    "sha": "8dd80eff94d6534ad2d12857b62c962dd4d07d78",
+    "size": 275189,
+    "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/CDE.csv?ref=main",
+    "html_url": "https://github.com/squareshift/stock_analysis/blob/main/CDE.csv",
+    "git_url": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/8dd80eff94d6534ad2d12857b62c962dd4d07d78",
+    "download_url": "https://raw.githubusercontent.com/squareshift/stock_analysis/main/CDE.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/squareshift/stock_analysis/contents/CDE.csv?ref=main",
+      "git": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/8dd80eff94d6534ad2d12857b62c962dd4d07d78",
+      "html": "https://github.com/squareshift/stock_analysis/blob/main/CDE.csv"
+    }
+  },
+  {
+    "name": "CMAX.csv",
+    "path": "CMAX.csv",
+    "sha": "c59dbc7d40c9630ff44bb0c28113122263234d1f",
+    "size": 18255,
+    "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/CMAX.csv?ref=main",
+    "html_url": "https://github.com/squareshift/stock_analysis/blob/main/CMAX.csv",
+    "git_url": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/c59dbc7d40c9630ff44bb0c28113122263234d1f",
+    "download_url": "https://raw.githubusercontent.com/squareshift/stock_analysis/main/CMAX.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/squareshift/stock_analysis/contents/CMAX.csv?ref=main",
+      "git": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/c59dbc7d40c9630ff44bb0c28113122263234d1f",
+      "html": "https://github.com/squareshift/stock_analysis/blob/main/CMAX.csv"
+    }
+  },
+  {
+    "name": "DELL.csv",
+    "path": "DELL.csv",
+    "sha": "44d0439e5171a46f6c73e7bfd9b795dca6e999c6",
+    "size": 42538,
+    "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/DELL.csv?ref=main",
+    "html_url": "https://github.com/squareshift/stock_analysis/blob/main/DELL.csv",
+    "git_url": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/44d0439e5171a46f6c73e7bfd9b795dca6e999c6",
+    "download_url": "https://raw.githubusercontent.com/squareshift/stock_analysis/main/DELL.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/squareshift/stock_analysis/contents/DELL.csv?ref=main",
+      "git": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/44d0439e5171a46f6c73e7bfd9b795dca6e999c6",
+      "html": "https://github.com/squareshift/stock_analysis/blob/main/DELL.csv"
+    }
+  },
+  {
+    "name": "FSM.csv",
+    "path": "FSM.csv",
+    "sha": "3e916b39a927f271324d48d9a02d3f975c2d5e16",
+    "size": 179895,
+    "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/FSM.csv?ref=main",
+    "html_url": "https://github.com/squareshift/stock_analysis/blob/main/FSM.csv",
+    "git_url": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/3e916b39a927f271324d48d9a02d3f975c2d5e16",
+    "download_url": "https://raw.githubusercontent.com/squareshift/stock_analysis/main/FSM.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/squareshift/stock_analysis/contents/FSM.csv?ref=main",
+      "git": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/3e916b39a927f271324d48d9a02d3f975c2d5e16",
+      "html": "https://github.com/squareshift/stock_analysis/blob/main/FSM.csv"
+    }
+  },
+  {
+    "name": "MYFW.csv",
+    "path": "MYFW.csv",
+    "sha": "7f07ecde14d44d5f6770cf55639d2c155e522b29",
+    "size": 45461,
+    "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/MYFW.csv?ref=main",
+    "html_url": "https://github.com/squareshift/stock_analysis/blob/main/MYFW.csv",
+    "git_url": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/7f07ecde14d44d5f6770cf55639d2c155e522b29",
+    "download_url": "https://raw.githubusercontent.com/squareshift/stock_analysis/main/MYFW.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/squareshift/stock_analysis/contents/MYFW.csv?ref=main",
+      "git": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/7f07ecde14d44d5f6770cf55639d2c155e522b29",
+      "html": "https://github.com/squareshift/stock_analysis/blob/main/MYFW.csv"
+    }
+  },
+  {
+    "name": "NTAP.csv",
+    "path": "NTAP.csv",
+    "sha": "0d5d91646a7d8f823b7625b8b794850e8c4fed23",
+    "size": 293440,
+    "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/NTAP.csv?ref=main",
+    "html_url": "https://github.com/squareshift/stock_analysis/blob/main/NTAP.csv",
+    "git_url": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/0d5d91646a7d8f823b7625b8b794850e8c4fed23",
+    "download_url": "https://raw.githubusercontent.com/squareshift/stock_analysis/main/NTAP.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/squareshift/stock_analysis/contents/NTAP.csv?ref=main",
+      "git": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/0d5d91646a7d8f823b7625b8b794850e8c4fed23",
+      "html": "https://github.com/squareshift/stock_analysis/blob/main/NTAP.csv"
+    }
+  },
+  {
+    "name": "QMCO.csv",
+    "path": "QMCO.csv",
+    "sha": "090c198bca8e64e672cebb987a3ed713ad1f573c",
+    "size": 268024,
+    "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/QMCO.csv?ref=main",
+    "html_url": "https://github.com/squareshift/stock_analysis/blob/main/QMCO.csv",
+    "git_url": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/090c198bca8e64e672cebb987a3ed713ad1f573c",
+    "download_url": "https://raw.githubusercontent.com/squareshift/stock_analysis/main/QMCO.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/squareshift/stock_analysis/contents/QMCO.csv?ref=main",
+      "git": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/090c198bca8e64e672cebb987a3ed713ad1f573c",
+      "html": "https://github.com/squareshift/stock_analysis/blob/main/QMCO.csv"
+    }
+  },
+  {
+    "name": "symbol_metadata.csv",
+    "path": "symbol_metadata.csv",
+    "sha": "a33e92e6122249fd9ebd8307a0182f4c3cbe0146",
+    "size": 2491,
+    "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/symbol_metadata.csv?ref=main",
+    "html_url": "https://github.com/squareshift/stock_analysis/blob/main/symbol_metadata.csv",
+    "git_url": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/a33e92e6122249fd9ebd8307a0182f4c3cbe0146",
+    "download_url": "https://raw.githubusercontent.com/squareshift/stock_analysis/main/symbol_metadata.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/squareshift/stock_analysis/contents/symbol_metadata.csv?ref=main",
+      "git": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/a33e92e6122249fd9ebd8307a0182f4c3cbe0146",
+      "html": "https://github.com/squareshift/stock_analysis/blob/main/symbol_metadata.csv"
+    }
+  }
+]
