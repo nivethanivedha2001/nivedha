@@ -1,19 +1,5 @@
 [
-  {
-    "name": "B.csv",
-    "path": "B.csv",
-    "sha": "7def96a714dc8ff006932d359e45c5476507dd11",
-    "size": 293517,
-    "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/A.csv?ref=main",
-    "html_url": "https://github.com/squareshift/stock_analysis/blob/main/A.csv",
-    "git_url": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/7def96a714dc8ff006932d359e45c5476507dd11",
-    "download_url": "https://raw.githubusercontent.com/squareshift/stock_analysis/main/A.csv",
-    "type": "file",
-    "_links": {
-      "self": "https://api.github.com/repos/squareshift/stock_analysis/contents/A.csv?ref=main",
-      "git": "https://api.github.com/repos/squareshift/stock_analysis/git/blobs/7def96a714dc8ff006932d359e45c5476507dd11",
-      "html": "https://github.com/squareshift/stock_analysis/blob/main/A.csv"
-    }
+swathi
   },
   {
     "name": "AA.csv",
