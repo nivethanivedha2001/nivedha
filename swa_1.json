@@ -1,7 +1,7 @@
 [
   {
-    "name": "A.csv",
-    "path": "A.csv",
+    "name": "B.csv",
+    "path": "B.csv",
     "sha": "7def96a714dc8ff006932d359e45c5476507dd11",
     "size": 293517,
     "url": "https://api.github.com/repos/squareshift/stock_analysis/contents/A.csv?ref=main",
